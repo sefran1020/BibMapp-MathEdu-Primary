@@ -1,0 +1,99 @@
+% =============================================================================
+% 2. METHODOLOGY
+% =============================================================================
+
+\section{Methodology}
+\label{sec:metodologia}
+
+\subsection{Study Design}
+
+This study adopts a systematic bibliometric mapping design \cite{zupic_bibliometric_2015}, combining quantitative bibliometric indicators with qualitative thematic synthesis. The protocol follows PRISMA 2020 \cite{page_prisma_2021} adapted for science mapping, consistent with recent guidelines for bibliometric-systematic literature review integration \cite{marzi_guidelines_2025}. The PRISMA framework continues to evolve through ongoing updates \cite{veroniki_update_2025,veroniki_updating_2025,nejstgaard_scoping_2025}, reinforcing the appropriateness of adapting its reporting principles to bibliometric contexts.
+
+
+\subsection{Search Strategy and Selection}
+
+The search strategy was operationalized as a tripartite Boolean
+intersection (Figure~\ref{fig:search_strategy}): Block~1, disciplinary
+domain (${\sim}37{,}000$ initial hits); Block~2, primary-level population
+(${\sim}4{,}400$); Block~3, pedagogical constructs --- RME,
+ethnomathematics, culturally relevant/responsive/sustaining pedagogy,
+funds of knowledge, problem-/project-based learning (${\sim}1{,}400$).
+String development followed an incremental sensitivity protocol on a
+Scopus base corpus (${\sim}564$ records); theoretical saturation was
+confirmed when peripheral synonyms (``context-based learning,''
+``place-based education,'' ``challenge-based learning'') increased
+retrieval by only $+0.5\%$ ($+3$ records).
+The validated string was executed across Scopus ($n = 367$), Web of
+Science ($n = 50$), and ERIC ($n = 253$), yielding 670 raw records;
+cross-database overlap (ERIC--Scopus: 18 shared; Scopus--WoS: 32)
+confirmed multi-source complementarity.
+Complete search strings, including ERIC-specific descriptor (DE) and
+free-text (TX) syntax, are documented in the supplementary protocol and
+project repository(\url{https://github.com/sefran1020/BibMapp-MathEdu-Primary}). The search window spanned from 2017 to 15 February 2026;
+language was limited to English (see Section~\ref{sec:limitations} for
+implications of this restriction in a decolonial-oriented study).
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.95\textwidth]{strategySearch.png}
+	\caption{Two-phase search strategy: incremental string development with
+		saturation testing (left) and multi-database execution with
+		deduplication pipeline (right). Saturation confirmed at $+0.5\%$
+		variation; 52 duplicates removed via DOI-based ($n=31$) and
+		title-fuzzy matching at 0.90 threshold ($n=21$); 610 unique records
+		retained with 100\% core-field completeness.}
+	\label{fig:search_strategy}
+\end{figure}
+
+Quality filtering removed 8~records lacking mandatory metadata (Scopus:
+3; ERIC: 5). Two-phase deduplication --- DOI matching (31 duplicates) and
+title-fuzzy similarity at 0.90 threshold (21 duplicates), the latter
+necessitated by 57.9\% DOI coverage in the raw corpus --- produced
+610~unique records with 100\% core-field completeness (Scopus: 315;
+ERIC: 229; WoS: 18). Institutional affiliation coverage (62.0\%) is
+acknowledged as a constraint on the geopolitical analysis
+(Section~\ref{sec:geo}). Saturation at the retrieval stage, combined
+with the two-stage LLM-assisted screening described in
+Section~\ref{sec:screening}, ensures that the final corpus of 62~articles
+reflects the deliberate specificity of the eligibility criteria rather
+than incomplete retrieval.
+
+
+\subsection{LLM-Assisted Screening}
+\label{sec:screening}
+
+A two-stage LLM-assisted screening was employed, motivated by emerging evidence that large language models enhance systematic review efficiency. Vivekanantha et al.\ \cite{vivekanantha_evaluating_2026} demonstrated GPT-5 sensitivities of 94.1--100\% in abstract screening at \$0.002--0.004 per abstract. Lopez-Pineda et al.\ \cite{lopez-pineda_validation_2025} validated Llama~3 (77.5\% sensitivity, 91.4\% specificity) and ChatGPT-4o mini (95.1\% specificity, 92.0\% accuracy) for biomedical screening, confirming that AI-assisted screening significantly reduces workload while maintaining acceptable sensitivity.
+
+In stage one, 610 abstracts were screened for broad thematic relevance. In stage two, 379 passing abstracts were evaluated against PICO criteria: Population (primary students or their teachers), Intervention (culturally situated mathematics instruction), Comparison (any), and Outcome (learning or engagement measures). Of these, 188 were excluded with documented justification, producing 62 empirical articles. The 10.2\% inclusion ratio (62/610) reflects the deliberate specificity of eligibility criteria requiring simultaneous presence of primary-level populations, culturally situated interventions, and empirical outcomes.
+
+\subsection{Abstract Quality Assessment}
+
+Each abstract was evaluated on informativeness dimensions (structure, content specificity, methodological transparency). Results confirmed 88.7\% above threshold (median $= 62.0/100$; structure $= 86.9/100$), validating abstracts as sufficiently informative for thematic synthesis. As a bibliometric mapping, individual study quality appraisal (e.g., MMAT) was not applied, consistent with established science mapping protocols \cite{zupic_bibliometric_2015,donthu_how_2021}.
+
+\subsection{Analytical Tools}
+
+The analysis employed multi-software triangulation:
+
+\begin{itemize}
+    \item \textbf{Bibliometrix R} \cite{aria_bibliometrix_2017}: descriptive indicators, Lotka's and Bradford's Laws, thematic mapping, Sankey diagrams. Bibliometrix provides a systematic, transparent, and reproducible review process through an open-source R-based workflow supporting comprehensive science mapping.
+
+    \item \textbf{VOSviewer} \cite{van_eck_software_2010}: keyword co-occurrence, bibliographic coupling, density visualization. VOSviewer's graphical representation is especially useful for displaying large bibliometric maps, and its co-occurrence analysis provides taxonomic and typological contributions to literature reviews \cite{klarin_how_2024}. Combined use with CiteSpace has been validated for complementary knowledge mapping \cite{ding_knowledge_2022}.
+
+    \item \textbf{CiteSpace} \cite{chen_citespace_2006}: burst detection using Kleinberg's algorithm, co-citation clustering, timeline visualization. CiteSpace conceptualizes a specialty as a time-variant duality between research fronts and intellectual bases, using burst detection to identify emergent concepts and betweenness centrality to highlight paradigm-shift pivots.
+
+    \item \textbf{RPYS} \cite{marx_detecting_2013}: applied to 1,174 cited references (1953--2025) to identify seminal publication years through deviation analysis, validated for uncovering historical roots of research fields \cite{bornmann_reference_2018,bornmann_reference_2023}.
+\end{itemize}
+
+A methodological note: document-level networks are exploratory --- the author co-citation network retains 11 nodes after thresholding from 1,174 cited references, and the bibliographic coupling network connects only 39 of 62 documents --- while the journal co-citation network (135 items) and keyword co-occurrence network (61 items from 331 unique terms) provide substantially more robust foundations for cluster interpretation.
+
+\subsection{Inductive Thematic Analysis with LLM Triangulation}
+
+Two LLM models were deployed independently for open coding: DeepSeek-Chat V3 and Claude Sonnet 4.6. This dual-model approach addresses the risk that a single model's biases may shape thematic extraction. Recent evidence supports LLM viability as coding instruments: Wen et al.\ \cite{wen_leveraging_2026} found GPT-4o achieved substantial agreement in thematic categorization ($\kappa = 0.61$--$0.65$) and strong semantic alignment in inductive coding (cosine similarity $= 0.76$--$0.79$); Zhang et al.\ \cite{zhang_exploring_2025} reported GPT-4 Cohen's Kappa of 0.57 in inductive coding with higher internal consistency than human coders; Rao and Singh \cite{rao_can_2025} confirmed ChatGPT's promise as a coding tool with precise prompts; and Ioan et al.\ \cite{ioan_generative_2025} demonstrated that after interpretive scaffolding, seven LLMs achieved perfect consensus on eight of nine coding categories.
+
+Each model received an identical structured prompt specifying the task (``Perform inductive thematic analysis of the following abstracts. For each abstract, identify the principal theme, assign a thematic label, and provide a one-sentence definition grounded in the abstract's content''), the unit of analysis (individual abstracts), the expected output format (theme label, definition, supporting verbatim excerpt), and explicit instructions to avoid generating themes unsupported by abstract text. The complete prompts are reproduced in Supplementary Material~S2. Models were run independently with no shared context; neither model's output was visible to the other during coding. Disagreements were resolved through a structured synthesis protocol: when both models identified substantively equivalent categories despite different labels (e.g., DeepSeek-Chat's ``RME-Based Contextual Learning'' and Sonnet's ``Contextually Grounded Mathematics Instruction''), the category was retained and relabelled to reflect the broader scope; when one model identified a category absent from the other, it was retained if supported by $\geq 3$ abstracts with verified grounding. The first author conducted human validation of all final categories against the original abstracts, confirming that each theme was traceable to specific textual evidence.
+
+Grounding verification served as hallucination control: each theme was traced to specific abstract passages. DeepSeek-Chat achieved 99\% grounding (1 flag/61 abstracts); Claude Sonnet 4.6 scored 90\% (9 flags). The importance of grounding is underscored by Abdullahi et al.'s \cite{abdullahi_rise_2026} systematic review confirming hallucination as a persistent LLM challenge. Convergence was assessed through Jaccard indices (0.20 for names, 0.16 for definitions) and structural semantic analysis. Despite modest lexical overlap --- attributable to taxonomic granularity differences (nine fine-grained vs.\ four broad themes) --- structural convergence was substantive, with both models identifying the same principal categories. The synthesized taxonomy is presented in Results (Table~\ref{tab:taxonomy}).
+
+\subsection{Limitations}
+
+Five limitations merit acknowledgment: (1) abstract-based analysis, mitigated by 88.7\% informativeness above threshold; (2) modest corpus size (62 articles), defended by documented PRISMA specificity (10.2\% inclusion); (3) LLM-assisted procedures, mitigated by dual-model triangulation and 90--99\% grounding; (4) fragile document-level networks (11 co-citation nodes after thresholding, 39 of 62 connected in bibliographic coupling), explicitly flagged as exploratory; (5) English-only search, potentially excluding relevant work in Indonesian, Portuguese, or Spanish --- a tension addressed through a post-hoc scope estimation in the Discussion (Section~\ref{sec:limitations}). These limitations are further contextualized therein.

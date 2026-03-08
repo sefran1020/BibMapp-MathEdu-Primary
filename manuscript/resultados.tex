@@ -1,0 +1,371 @@
+% =============================================================================
+% 3. RESULTS
+% =============================================================================
+
+\section{Results}
+\label{sec:resultados}
+
+\subsection{Corpus Characterization and Publication Dynamics}
+
+This systematic bibliometric mapping followed PRISMA 2020 guidelines adapted for science mapping studies. The search across Scopus ($n = 367$), Web of Science ($n = 50$), and ERIC ($n = 253$) yielded 670 raw records. After quality filtering (removal of 8 records lacking title or authors) and deduplication (52 duplicates identified via DOI matching and title-fuzzy similarity), 610 unique records entered the screening phase. A two-stage LLM-assisted screening---first against broad thematic relevance (610 abstracts) and then against the PICO criteria specified in the review protocol (379 abstracts evaluated, 188 excluded with documented justification)---produced a final corpus of 62 empirical articles published between 2017 and 15 February 2026, authored by 191 researchers affiliated with 57 institutions across 16 countries and disseminated through 46 journals. The inclusion ratio of 10.2\% (62/610) reflects the deliberate specificity of the eligibility criteria, which required simultaneous presence of primary-level populations, culturally situated interventions, and empirical evidence of learning outcomes. An abstract quality assessment confirmed that 88.7\% of the included articles scored above the informativeness threshold (median quality score $= 62.0/100$; structure dimension $= 86.9/100$), validating the abstracts as sufficiently informative units of analysis for the thematic synthesis conducted in Section~\ref{sec:thematic}. As a bibliometric mapping rather than an effectiveness review, individual study quality appraisal (e.g., MMAT) was not applied, consistent with established science mapping protocols \cite{zupic_bibliometric_2015,donthu_how_2021}. Table~\ref{tab:indicators} summarizes the core bibliometric indicators.
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of core bibliometric indicators.}
+\label{tab:indicators}
+\begin{tabular}{lr}
+\toprule
+Indicator & Value \\
+\midrule
+Records retrieved (3 databases) & 670 \\
+Unique records after deduplication & 610 \\
+Final included articles & 62 \\
+Unique authors & 191 \\
+Sources (journals/proceedings) & 46 \\
+Countries represented & 16 \\
+Total citations & 583 \\
+Median citations per document & 9.4 \\
+$h$-index & 12 \\
+Unique author keywords & 331 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{bar_docs_per_year.png}
+\caption{Annual scientific production of the corpus (2017--2026).}
+\label{fig:annual_production}
+\end{figure}
+
+The annual scientific production (Figure~\ref{fig:annual_production}) reveals an uneven but accelerating trajectory. An initial peak of 11 documents in 2017 was followed by a contraction ($n = 2$ in 2018), after which output recovered gradually, reaching 15 documents in 2025---the most productive year to date. While the compound annual growth rate approximates 14.2\%, this figure should be interpreted cautiously given year-to-year volatility characteristic of emerging niches. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{rri.png}
+\caption{Relative Research Interest (RRI) index, 2017--2025.}
+\label{fig:rri}
+\end{figure}
+
+The Relative Research Interest index, rising from 0.032 in 2018 to 0.242 in 2025 (Figure~\ref{fig:rri}), provides a more robust confirmation that the topic is capturing an increasing share of scholarly attention.
+
+Author productivity follows Lotka's Law: only one author (Putri, R.I.I.) contributed three documents, six authors contributed two each, and the remaining 184 (96\%) contributed a single publication. This fragmented authorship landscape reflects a field populated by numerous small teams rather than consolidated research groups, typical of emerging interdisciplinary domains.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{bradford_journals.png}
+\caption{Journal dissemination by Bradford zones. The core (Zone~1: 3 journals, 13 articles) concentrates 21\% of output; the long tail (Zone~3: 35 journals, 33 articles) reflects the dispersed publication landscape typical of an emerging interdisciplinary niche. The distribution exhibits qualitative concentration but departs from classical Bradford equipartition (see text).}
+\label{fig:bradford}
+\end{figure}
+
+Journal dissemination exhibits the qualitative concentration structure predicted by Bradford's Law but departs from classical equipartition (Figure~\ref{fig:bradford}). The Bibliometrix zoning algorithm partitions the 46 journals into three zones --- Zone~1 (core): 3 journals producing 13 articles (21\%); Zone~2: 8 journals, 16 articles (26\%); Zone~3: 35 journals, 33 articles (53\%) --- yielding a journal ratio of 1\,:\,2.7\,:\,11.7. To assess conformity formally, observed zone article counts (13/16/33) were compared against theoretically expected counts under equal-yield partitioning ($\approx 20.7$ articles per zone). The chi-square statistic ($\chi^{2} = 10.3$, $df = 2$, $p = .006$) confirms that the distribution departs significantly from Bradford equipartition, as expected for small emerging corpora where a few prolific venues coexist with a long tail of single-article outlets \cite{egghe_power_2005}. The qualitative concentration pattern --- a small core of high-yield journals and a large periphery --- remains structurally informative despite this departure. The core zone --- \emph{Journal of Physics: Conference Series} ($n = 5$), \emph{Journal on Mathematics Education} ($n = 4$), and \emph{Journal of Urban Mathematics Education} ($n = 4$) --- reveals two distinct publication ecosystems: an Indonesian conference-proceedings tradition and a U.S.-based equity-oriented community that rarely overlap.
+
+\subsection{Geopolitical Distribution and Collaboration Networks}
+\label{sec:geo}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{country_distribution.png}
+\caption{Geographic distribution of the corpus by corresponding-author country.}
+\label{fig:geo}
+\end{figure}
+
+The geographic distribution of the corpus (Figure~\ref{fig:geo}) discloses a striking departure from the traditional dominance of the Global North in educational research. Indonesia emerges as the leading contributor, with 17 documents classified by corresponding-author affiliation (15 single-country publications and 2 multi-country partnerships), accumulating 400 citations and an $h$-index of 9---substantially exceeding the output of the United States ($n = 7$ by affiliated authors, 47 citations, $h = 3$) and South Africa ($n = 4$, 23 citations, $h = 3$). Other contributing nations include Thailand ($n = 3$), Ghana ($n = 1$), Turkey ($n = 1$), Colombia ($n = 2$), Serbia ($n = 2$), Australia ($n = 2$), and Malaysia ($n = 2$), representing 16 identified countries in total (Table~\ref{tab:countries}).
+
+\begin{table}[htbp]
+\centering
+\caption{Top contributing countries by production and impact.}
+\label{tab:countries}
+\begin{threeparttable}
+\begin{tabular}{lrrrrr}
+\toprule
+Country & Documents & SCP & MCP & Total citations & $h$-index \\
+\midrule
+Indonesia     & 17 & 15 & 2 & 400 & 9 \\
+United States &  7 &  5 & 2 &  47 & 3 \\
+South Africa  &  4 &  2 & 2 &  23 & 3 \\
+Thailand      &  3 &  2 & 1 &   4 & 1 \\
+Australia     &  2 &  2 & 0 &  33 & 2 \\
+Ghana         &  1 &  0 & 1 &  15 & 1 \\
+Colombia      &  2 &  1 & 1 &   3 & 1 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\small
+\item SCP = single-country publications; MCP = multi-country publications.
+\item Table shows the 7 countries with the highest production; the remaining 9 countries (Turkey, Serbia, Malaysia, Mexico, Spain, Japan, Eswatini, Canada, China) each contributed $\leq 1$ document as corresponding-author country, totalling 16 countries.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+This Indonesian leadership is theoretically grounded in the systematic adaptation of RME and ethnomathematics into the national curriculum, encompassing Sundanese cultural models for geometry \cite{nugraha_sundanese_2020}, Javanese mosque architecture as geometric source \cite{zuliana_geometrical_2023}, Madurese ethnomathematics-based digital materials \cite{basri_development_2025}, the Balinese \emph{Wa Pat Nem Tus Dasa} counting system \cite{payadnya_exploring_2025}, Papuan crown geometric patterns \cite{lestari_geometric_2025}, and the Tordauk \emph{jerpara tel} tradition \cite{labuem_mathematics_2025}. This breadth suggests that Indonesian researchers have operationalized local wisdom--mathematics integration more systematically than any other national community in the corpus.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{network_coauthorship_countries_cluster.png}
+\caption{Co-authorship network by countries (VOSviewer cluster visualization).}
+\label{fig:coauth}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{scp_mcp_analysis.png}
+\caption{Single-country publications (SCP) vs.\ multi-country publications (MCP) ratio by country.}
+\label{fig:mcp}
+\end{figure}
+
+The co-authorship network by countries (Figure~\ref{fig:coauth}), comprising 16 nodes and only 8 links (total link strength $= 10$), reveals profoundly fragmented collaboration. VOSviewer clustering identifies four geographically coherent components: an Indonesian--Malaysian dyad (Cluster~3), a U.S.--South African--Ghanaian--Eswatini component (Cluster~7), a Latin American--Spanish triad linking Colombia, Mexico, and Spain (Cluster~5), and a Thailand--Japan dyad (Cluster~4); Turkey, Australia, Canada, China, and Serbia remain isolates without co-authorship links. The MCP ratio of only 17.9\% (Figure~\ref{fig:mcp}) confirms that culturally situated mathematics education remains a nationally embedded enterprise whose insularity may limit the transferability of findings. Bibliographic coupling by countries reinforces this pattern: Indonesia and Malaysia share the strongest intellectual link (TLS $= 52$), while the Colombia--Mexico--Spain triad forms a tightly coupled Hispanophone bloc (TLS $= 32$ per pair), suggesting that language and regional policy ecology, rather than theoretical tradition, primarily structure cross-national knowledge exchange.
+
+From a geopolitics-of-knowledge perspective, the production frontier is driven by Global South researchers redefining mathematics as a cultural product. Ghanaian studies center indigenous knowledge as foundational, articulating three teacher stances: Practical Inclusionist, Critical Incorporationist, and Integrativist \cite{gyamerah_towards_2025}. South African research leverages Ndebele art for geometry \cite{motseki_transforming_2026} and indigenous games for numeracy \cite{hadebe-ndlovu_using_2025}. Colombian work articulates mathematics with interculturality through communities of practice \cite{chaves_improvement_2023}. This repositioning challenges the historically Western-centric theorization of the field.
+
+\subsection{Intellectual Structure: Co-citation, Bibliographic Coupling, and Reference Spectroscopy}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{network_cocitation_cluster.png}
+\caption{Co-citation network (VOSviewer cluster visualization; 11 nodes meeting the minimum co-citation threshold from 1,174 total cited references). The tripartite intellectual base mirrors the thematic taxonomy: Rosa--Arisetyawan (ethnomathematics foundations), Ladson-Billings--Leonard (CRP tradition), and Heuvel-Panhuizen--Heinze (RME cognitive research). Extreme dispersion across cited references reflects a field drawing on heterogeneous disciplinary sources.}
+\label{fig:cocitation}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{network_bibliographic_coupling_cluster.png}
+\caption{Bibliographic coupling network (VOSviewer; 39 connected documents of 62, with 23 isolates). The 16 loosely connected clusters and 23 disconnected documents confirm that the corpus comprises numerous small research teams sharing limited common reference bases --- a structural signature of an emerging interdisciplinary field that has not yet consolidated a unified theoretical canon.}
+\label{fig:coupling}
+\end{figure}
+
+The intellectual architecture was examined through co-citation analysis (Figure~\ref{fig:cocitation}), bibliographic coupling (Figure~\ref{fig:coupling}), and Reference Publication Year Spectroscopy (RPYS). A methodological note is warranted regarding network sizes. The author co-citation network, after applying minimum co-citation thresholds, retains only 11 nodes organized in five clusters (Figure~\ref{fig:cocitation}), reflecting extreme dispersion across 1,174 unique cited references. Key co-cited pairs include Rosa (2011)--Arisetyawan (2014) in a cluster representing ethnomathematics foundations, Ladson-Billings (1995)--Leonard (2010) anchoring the CRP tradition, and Heuvel-Panhuizen (2003)--Heinze (2009) representing RME cognitive research --- a tripartite intellectual base that mirrors the thematic taxonomy developed in Section~\ref{sec:thematic}. The bibliographic coupling network connects only 39 of 62 documents through shared references, with 23 documents remaining isolates and 39 links distributed across 16 clusters. The co-authorship network by authors (165 items, 286 links, 44 clusters) confirms extreme fragmentation: each cluster essentially corresponds to a single paper's authorial team, consistent with the Lotka's Law finding. By contrast, the journal co-citation network (135 journals, with \emph{Educational Studies in Mathematics} [TLS $= 119$] and \emph{Journal for Research in Mathematics Education} [TLS $= 110$] as central nodes) and the keyword co-occurrence network (61 items, 198 links) provide substantially more robust foundations for structural interpretation. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{rpys_enhanced.png}
+\caption{Reference Publication Year Spectroscopy (RPYS): deviation analysis of 1,174 cited references (1953--2025).}
+\label{fig:rpys}
+\end{figure}
+
+RPYS, applied to the 1,174 cited references spanning 1953--2025, identifies the seminal periods that shaped the knowledge base (Figure~\ref{fig:rpys}). Three major deviation peaks emerge above one standard deviation: (a) 1990--1995, marking the definitive entry of situated cognition theory and early ethnomathematics into the primary education discourse; (b) 2000--2002, coinciding with the consolidation of constructivist epistemologies and the initial formalization of RME for elementary grades; and (c) 2008--2014, when the focus shifted toward teacher education, curriculum design, and the methodological operationalization of culturally responsive pedagogies. These peaks constitute the cognitive anchors of the field, documenting a progressive movement from general educational psychology toward specialized culturally situated frameworks.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{concept_lifecycle.png}
+\caption{Concept lifecycle analysis: emergence, peak, and decay of seminal concepts in cited references.}
+\label{fig:lifecycle}
+\end{figure}
+
+The concept lifecycle analysis (Figure~\ref{fig:lifecycle}) provides temporal granularity to this evolution. ``Mathematics Education'' emerged in the cited literature in 1973 and peaked in 2020 ($n = 796$ references), while ``Psychology'' (emergence: 1953, peak: 2019, $n = 685$) and ``Pedagogy'' (emergence: 1973, peak: 2015, $n = 448$) provided foundational scaffolding. Critically, both ``Curriculum'' and ``Teaching Method'' peaked in 2014 ($n = 117$ and $n = 87$, respectively), confirming that this period served as the bridge between theoretical advocacy and practical implementation. The dominant concept co-occurrence pair, Mathematics Education $\times$ Psychology ($n = 515$), underscores the persistently cognitive framing of the field, while the pair Pedagogy $\times$ Sociology ($n = 167$) signals the growing influence of socio-cultural perspectives (Table~\ref{tab:concepts}).
+
+\begin{table}[htbp]
+\centering
+\caption{Top seminal concepts and lifecycle parameters from Reference Spectroscopy.}
+\label{tab:concepts}
+\resizebox{14cm}{!}{
+\begin{tabular}{lrrrr}
+\toprule
+Concept & Emergence & Peak year & Total references & Phase \\
+\midrule
+Mathematics education & 1973 & 2020 & 796 & Foundational \\
+Psychology            & 1953 & 2019 & 685 & Foundational \\
+Pedagogy              & 1973 & 2015 & 448 & Foundational \\
+Sociology             & 1973 & 2017 & 289 & Active \\
+Curriculum            & 1976 & 2014 & 117 & Foundational \\
+Ethnomathematics      & ---  & ---  &  57 & Active \\
+Teacher education     & ---  & ---  &  46 & Active \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The Price Index---measuring the proportion of references younger than five years---yields a corpus mean of 43.8\% with a median reference age of six years. This moderate value indicates a balanced knowledge base, neither overly anchored in historical literature nor excessively reliant on ephemeral sources, consistent with a field that is consolidating classical foundations while rapidly incorporating recent empirical contributions.
+
+\subsection{Conceptual Structure: Keyword Networks, Bursts, and Thematic Evolution}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{network_keyword_cooccurrence_cluster.png}
+\caption{Keyword co-occurrence network (VOSviewer cluster visualization; 61 items meeting the co-occurrence threshold from 331 unique author keywords). Five clusters emerge: Cluster~1 integrates culturally responsive education and ethnomathematics around teacher knowledge; Cluster~4 centres on ``mathematics instruction'' (highest link strength, TLS~$= 114$) capturing the RME contextual tradition; Cluster~5 groups instructional-methodological terms. ``Ethnomathematics'' (average year $= 2024.1$) appears as the most recent entry, signalling active expansion.}
+\label{fig:keyword_network}
+\end{figure}
+
+The conceptual landscape was mapped through keyword co-occurrence (VOSviewer) and burst detection (Kleinberg algorithm, CiteSpace). The keyword co-occurrence network (Figure~\ref{fig:keyword_network}), comprising 61 items, 198 links, and five clusters, reveals the field's conceptual organization. Cluster~1, the largest (21 items), integrates culturally responsive education, ethnomathematics, and teacher knowledge terms, anchored by ``culturally relevant education'' (total link strength [TLS] $= 89$) and ``elementary school teachers'' (TLS $= 64$); notably, ``ethnomathematics'' (8 citations, average publication year $= 2024.1$) and ``teacher attitudes'' (average publication year $= 2023.4$) represent the most recent entries in this cluster. Cluster~5 (16 items) groups instructional-methodological terms around ``teaching methods'' (TLS $= 106$) and ``foreign countries'' (TLS $= 85$), while Cluster~4 (13 items) centers on ``mathematics instruction'' (TLS $= 114$, the highest in the network) and ``relevance (education)'' (TLS $= 28$), capturing the RME contextual tradition. Cluster~3 (8 items) groups preservice teacher education with linguistic diversity (``bilingualism,'' ``English language learners''), and Cluster~2, the smallest (3 items), links ``students,'' ``teaching,'' and ``learning process'' as a peripheral bridge. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{network_keyword_cooccurrence_density.png}
+\caption{Keyword co-occurrence density map (VOSviewer).}
+\label{fig:density}
+\end{figure}
+
+The density map (Figure~\ref{fig:density}) shows ``mathematics instruction'' and ``culturally relevant education'' in the densest zones, while ``ethnomathematics'' and ``indigenous knowledge'' reside in lower-density peripheral zones---a signature of active expansion.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{burst_keywords.png}
+\caption{Top keyword bursts detected by Kleinberg's algorithm (CiteSpace), 2017--2025.}
+\label{fig:bursts}
+\end{figure}
+
+Burst detection (Figure~\ref{fig:bursts}) quantifies the temporal dynamics of research attention. The most powerful keyword bursts are ``mathematics instruction'' and ``mathematics education'' (Strength $= 17$ each, 2017--2025), followed by ``foreign countries'' (Strength $= 14$), ``teaching methods'' (Strength $= 14$), and ``culturally relevant education'' (Strength $= 13$). Notably, ``ethnomathematics'' displays a more recent and narrower burst (Strength $= 8$, 2023--2025), confirming that this subfield is entering its most active growth phase. The burst in ``elementary school students'' (Strength $= 10$) corroborates that the primary level has become the principal laboratory for cultural situatedness in mathematics education.
+
+Journal bursts reveal an instructive venue migration: the \emph{Journal of Physics: Conference Series} dominated during 2017--2019 (Strength $= 5$), reflecting an early Indonesian conference-proceedings phase, while the \emph{Journal on Mathematics Education} emerged during 2024--2025 (Strength $= 4$), signaling maturation toward peer-reviewed journal publication. The \emph{Journal of Urban Mathematics Education} maintained a sustained burst throughout the entire period (2017--2025, Strength $= 4$), anchoring the U.S.-based equity-oriented strand.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{thematic_map_strategic_diagram.png}
+\caption{Strategic thematic map: themes positioned by centrality (relevance) and density (development).}
+\label{fig:thematic_map}
+\end{figure}
+
+The strategic thematic map (Figure~\ref{fig:thematic_map}) positions themes along centrality and density. Motor themes include ``teaching methods'' and ``culturally relevant education''; niche themes include ``ethnomathematics'' and ``indigenous knowledge,'' indicating internally developed communities not yet fully integrated with the mainstream. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{sankey_thematic_evolution.png}
+\caption{Thematic evolution Sankey diagram showing convergence of RME and ethnomathematics traditions.}
+\label{fig:sankey}
+\end{figure}
+
+The thematic evolution Sankey (Figure~\ref{fig:sankey}) documents progressive convergence between initially separate RME and ethnomathematics traditions.
+
+\subsection{Research Fronts and Impact Dynamics}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{cluster_network_light.png}
+\caption{CiteSpace co-citation cluster analysis identifying five research fronts. Three major clusters are visually prominent: Cluster~\#1 (Realistic/Cognition), Cluster~\#2 (Sundanese Ethnomathematics), and Cluster~\#3 (Culturally Responsive Mathematical Modeling). Clusters~\#0 and~\#4, identified algorithmically, contain fewer nodes and are not visually distinct at this scale. Modularity $Q = 0.384$ ($Q > 0.3$); the moderate silhouette ($S = 0.305$) reflects genuine conceptual fragmentation across partially overlapping traditions.}
+\label{fig:clusters}
+\end{figure}
+
+The CiteSpace co-citation cluster analysis (Modularity $Q = 0.384$, significant at $Q > 0.3$) identifies five research fronts organized around shared intellectual bases (Figure~\ref{fig:clusters}). The mean silhouette ($S = 0.305$), while below the 0.7 threshold for strong cluster coherence, is itself informative: it reflects the genuine conceptual fragmentation across partially overlapping traditions---RME, ethnomathematics, culturally responsive pedagogy, and play-based learning---that the field has not yet resolved into a unified framework. The three major clusters visible in the visualization are Cluster~\#1, ``Realistic/Cognition'' (LLR terms), grouping studies investigating how realistic contexts enhance mathematical cognition, spanning Ghanaian cultural games \cite{owusu_alikoto_2023} and RME-based estimation tasks \cite{altiner_exploring_2024}; Cluster~\#2, ``Sundanese Ethnomathematics,'' constituting the Indonesian core centered on indigenous geometric patterns \cite{nugraha_sundanese_2020,supriadi_ethnomathematics_2024}; and Cluster~\#3, ``Culturally Responsive Mathematical Modeling (CRMM) and Social Justice,'' representing a transformative front where mathematics serves as a tool for racial equity \cite{suh_exploring_2024,turner_teacher_2023}. Two smaller clusters are identified algorithmically but contain too few nodes to appear as distinct visual groupings: Cluster~\#0, ``Symbolic Communication,'' capturing comparative studies across Japanese, Laotian, and Thai classrooms \cite{thinwiangthong_investigation_2024}; and Cluster~\#4, ``Fractions/Multiplication,'' encompassing culturally contextualized fraction instruction \cite{putri_learning_2018,permatasari_using_2025}.
+
+The Field-Weighted Citation Impact (FWCI), normalized by publication year, document type, and subject area, yields a corpus median of 1.074 and a mean of 4.498 (SD $= 8.15$), with 54.5\% of articles exceeding the world average of 1.0 (Table~\ref{tab:fwci}). The high standard deviation indicates a strongly right-skewed distribution: while the typical article in this field achieves near-average impact, studies that cross disciplinary boundaries or introduce novel cultural--pedagogical integrations generate disproportionately high citations. The topic ``Mathematics Education and Teaching Techniques'' achieves a mean FWCI of 8.23 across seven articles (Table~\ref{tab:fwci}), providing robust evidence that methodological innovation within culturally situated frameworks generates above-average impact. As an isolated outlier, the single STEM-focused article \cite{min_unpacking_2023} attains an FWCI of 26.14 --- excluded from the table given $N = 1$. This datum is reported for transparency but cannot sustain any inference about field-level demand; it is best regarded as a bibliometric curiosity warranting future investigation rather than evidence of a trend.
+
+\begin{table}[htbp]
+\centering
+\caption{Field-Weighted Citation Impact by selected topics.}
+\label{tab:fwci}
+\resizebox{14cm}{!}{
+\begin{tabular}{lrrr}
+\toprule
+Topic & $N$ & Median FWCI & Mean FWCI (SD) \\
+\midrule
+Mathematics Education \& Teaching Tech. & 7  &  1.92 &  8.23 (10.4) \\
+Mathematics Education \& Pedagogy       & 12 &  1.05 &  2.77 (3.9) \\
+Cognitive \& Developmental Aspects      & 3  &  1.51 &  1.61 (0.5) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+To identify documents whose citation performance exceeds the trajectory of their reference base, we computed an Outgrow Index defined as $\text{CR} = C_i / \bar{C}_{\text{refs},i}$, where $C_i$ is the citation count of article $i$ and $\bar{C}_{\text{refs},i}$ is the mean citation count of its cited references. Values above 0.5 indicate that the article has accumulated citations at a rate exceeding half that of its intellectual predecessors, suggesting emergent impact. By this measure, Chasanah et al.\ \cite{chasanah_effectiveness_2020} achieve CR $= 0.729$, Ndiung et al.\ \cite{ndiung_effect_2021} reach 0.590, and Motseki et al.\ \cite{motseki_transforming_2026} attain 0.500 despite very recent publication. These high-outgrow articles share a common characteristic: they bridge foundational theories of the 1990s with evidence-based classroom interventions, offering empirical validation previously absent from the culturally situated mathematics discourse.
+
+The Shannon Diversity Index ($H'$) of cited concepts declines from 3.93 in 2017 (73 concepts) to 2.64 in 2026 (14 concepts), indicating progressive conceptual convergence. This narrowing reflects the field's maturation from a broadly dispersed set of theoretical influences toward a more focused and internally coherent research agenda centered on RME, ethnomathematics, and culturally responsive pedagogy.
+
+\subsection{Population, Methodology, and Inductive Thematic Synthesis}
+\label{sec:thematic}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{population_distribution.png}
+\caption{Distribution of studied populations across the corpus.}
+\label{fig:population}
+\end{figure}
+
+The population analysis (Figure~\ref{fig:population}) confirms that elementary school students constitute the primary target of this research (32.3\%, $n = 20$), followed by in-service teachers (19.4\%, $n = 12$) and primary school students (14.5\%, $n = 9$). When functionally combined, students in grades 1--6 account for over half of all studied populations, validating the corpus's focus on the primary level. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{population_focus_heatmap.png}
+\caption{Population-by-research-focus heatmap.}
+\label{fig:heatmap_pop}
+\end{figure}
+
+The population-by-research-focus heatmap (Figure~\ref{fig:heatmap_pop}) reveals that student-focused studies concentrate on \emph{Teaching Methods and Pedagogy} ($n = 20$), while teacher-focused studies cluster around \emph{Professional Development} ($n = 9$) and \emph{Curriculum Design and Integration} ($n = 13$). \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{sankey_population_focus_tool.png}
+\caption{Sankey diagram: flow from population to research focus to intervention tool.}
+\label{fig:sankey_flow}
+\end{figure}
+
+The Sankey diagram (Figure~\ref{fig:sankey_flow}) traces the flow from population to research focus to intervention tool, confirming that RME-based approaches dominate as the most frequently employed intervention ($n = 11$), followed by interviews ($n = 6$) and ethnomathematics-based digital teaching materials ($n = 4$).
+
+Methodologically, the corpus is characterized by a prevalence of qualitative designs ($n = 15$), followed by quantitative ($n = 9$), interview-based ($n = 7$), case study and experimental designs ($n = 6$ each), quasi-experimental ($n = 5$), and mixed methods ($n = 5$). \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{sample_size_distribution.png}
+\caption{Distribution of sample sizes across the corpus (median $= 42$).}
+\label{fig:samples}
+\end{figure}
+
+Sample sizes are generally small, with a median of 42 participants (range: 2--720; Figure~\ref{fig:samples}). Only a handful of studies employ samples exceeding 100, most notably Salami \cite{salami_transformation_2017} with 720 pupils and Basri et al.\ \cite{basri_development_2025} with 153 students. This predominance of small-scale, context-specific designs provides depth of understanding but limits the generalizability of findings---a critical methodological characteristic that defines the field's current stage.
+
+The inductive thematic analysis was conducted through independent LLM-assisted coding by two models (DeepSeek-Chat V3 and Claude Sonnet 4.6) processing the 61 valid abstracts. DeepSeek-Chat identified nine themes at fine granularity, while Claude Sonnet 4.6 consolidated the evidence into four broader thematic clusters. Despite this difference in taxonomic resolution---reflected in modest Jaccard indices (0.20 for theme names, 0.16 for definitions)---the structural convergence is substantive: both models independently identified contextually grounded mathematics instruction encompassing RME and problem-based approaches ($\sim$7--18 studies), cultural and ethnomathematical integration ($\sim$10--13 studies), teacher preparation and professional development ($\sim$3--9 studies), and higher-order thinking and cognitive skills ($\sim$2--6 studies) as the principal organizing categories. The divergence is one of taxonomic resolution (lumpers versus splitters) rather than conceptual disagreement. Critically, DeepSeek-Chat achieved a grounding score of 99\% (1 hallucination flag) and Claude Sonnet 4.6 scored 90\% (9 flags), both within acceptable thresholds for abstract-based thematic extraction. The synthesized taxonomy (Table~\ref{tab:taxonomy}), integrating DeepSeek-Chat's finer distinctions with Sonnet's broader conceptual architecture, identifies three analytical axes.
+
+%\begin{table}[htbp]
+%\centering
+%\caption{Synthesized thematic taxonomy from triangulated inductive analysis.}
+%\label{tab:taxonomy}
+%\begin{threeparttable}
+%\begin{tabularx}{\textwidth}{Xrrrl}
+%\toprule
+%Theme & Studies & Robust. & Conv. & Key subthemes \\
+%\midrule
+%Contextually Grounded Mathematics (RME) & $\sim$7--18 & High & Both & Contextual problem-solving; progressive formalization \\
+%Ethnomathematical \& Cultural Integration & $\sim$10--13 & High & Both & Cultural preservation; local wisdom; indigenous artifacts \\
+%Culturally Responsive Pedagogy & $\sim$11 & High & Both\tnote{a} & Social justice modeling; linguistic responsiveness \\
+%Teacher Preparation \& Development & $\sim$3--9 & High & Both & Preservice education; pedagogical competencies \\
+%Higher-Order Thinking \& Problem-Solving & $\sim$2--6 & Med. & Both & Creative/critical thinking; symbolic--situational gap \\
+%\bottomrule
+%\end{tabularx}
+%\begin{tablenotes}
+%\small
+%\item[a] CRP identified as standalone theme by DeepSeek-Chat; subsumed under Cultural Integration by Sonnet.
+%\end{tablenotes}
+%\end{threeparttable}
+%\end{table}
+
+\begin{table}[htbp]
+	\centering
+	\caption{Synthesized thematic taxonomy from triangulated inductive analysis.}
+	\label{tab:taxonomy}
+	\begin{threeparttable}
+		\small
+		\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X
+				>{\centering\arraybackslash}p{1.3cm}
+				>{\centering\arraybackslash}p{1.3cm}
+				>{\centering\arraybackslash}p{1.3cm}
+				>{\raggedright\arraybackslash}X}
+			\toprule
+			\textbf{Theme} & \textbf{Studies} & \textbf{Robust.} & \textbf{Conv.} & \textbf{Key subthemes} \\
+			\midrule
+			Contextually Grounded Mathematics (RME) & $\sim$7--18 & High & Both & Contextual problem-solving; progressive formalization \\[4pt]
+			Ethnomathematical \& Cultural Integration & $\sim$10--13 & High & Both & Cultural preservation; local wisdom; indigenous artifacts \\[4pt]
+			Culturally Responsive Pedagogy          & $\sim$11    & High & Both\tnote{a} & Social justice modeling; linguistic responsiveness \\[4pt]
+			Teacher Preparation \& Development      & $\sim$3--9  & High & Both & Preservice education; pedagogical competencies \\[4pt]
+			Higher-Order Thinking \& Problem-Solving & $\sim$2--6 & Med. & Both & Creative/critical thinking; symbolic--situational gap \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}
+			\footnotesize
+			\item[a] CRP identified as standalone theme by DeepSeek-Chat; subsumed under Cultural Integration by Sonnet.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+The first analytical axis, \emph{Cultural Context Integration} (covering approximately 50--75\% of the corpus depending on taxonomic resolution), subsumes the three primary mechanisms through which culture enters the mathematics classroom. These mechanisms are operationally distinct. Realistic Mathematics Education acts as a contextual bridge between abstract concepts and localized scenarios, as demonstrated by the use of RME-supported concept cartoons for measurement estimation among fourth-graders \cite{altiner_exploring_2024}, learning trajectories for fractions designed around Indonesian traditional cakes \cite{permatasari_using_2025}, and the Bukit Sulap tourism context for surface area of polyhedra \cite{adha_when_2024}. Ethnomathematical approaches prioritize the preservation of indigenous knowledge by treating cultural artifacts as mathematical primary sources---from the modular arithmetic in the Balinese \emph{Wa Pat Nem Tus Dasa} counting system \cite{payadnya_exploring_2025} to the geometric properties of Javanese traditional mosques \cite{zuliana_geometrical_2023}, the Sa'o Ria Flores traditional house for flat geometry \cite{mei_problem-solving_2025}, and the \emph{batek} and \emph{laga} patterns of the Kalinga tribe \cite{hortelano_recontextualizing_2024}. Culturally Responsive Pedagogy infuses mathematics with social criticality, illustrated by the Library Diversity Project where primary students evaluated racial representation through mathematical modeling \cite{suh_exploring_2024}, and by the conceptualization of Black parents as guides for children's mathematical identity development \cite{cunningham_we_2021}. This tripartite distinction---RME as contextual bridge, ethnomathematics as epistemological preservation, and CRP as social-justice instrument---constitutes a key conceptual contribution of this mapping, as the three mechanisms have been theorized separately in the literature but have not been empirically distinguished within a single primary-education corpus.
+
+The second axis, \emph{Technology versus Traditional Methods} (approximately 30--37\% coverage), reveals a productive tension between digital modernization and cultural preservation. Studies leverage tools such as Minecraft: Education Edition for modeling Malaysian cultural events \cite{ng_framework_2025}, educational comics for division concepts \cite{canbulut_impact_2022}, and Madurese ethnomathematics-based digital teaching materials \cite{basri_development_2025}. However, a critical epistemological obstacle emerges: students in the Sundanese context struggled to create visual models representing mathematical concepts from traditional games, even on mobile learning platforms \cite{supriadi_ethnomathematics_2024}. This finding---that technology cannot bypass the semiotic mediation required to translate embodied cultural experience into formal mathematical representation---has implications for instructional design that extend beyond this specific cultural context.
+
+The third axis, \emph{Problem-Solving and Social Dynamics} (approximately 21--39\% coverage), captures the intersection of individual cognitive development and communal learning. Play-based strategies---including indigenous games such as Amagende in South Africa \cite{hadebe-ndlovu_using_2025}, \emph{Alikoto} in Ghana \cite{owusu_alikoto_2023}, and mathematics clubs \cite{hebe_agency_2025}---enhance engagement through physical activity and peer interaction. The Thailand Lesson Study Incorporated Open Approach model demonstrates how students' mathematization progresses from real-world representations to symbolic abstraction through structured whole-class discussion \cite{bunlang_students_2024}. Teacher agency emerges as the linchpin of transformation across contexts, from the Ghanaian typology of indigenous knowledge integration stances \cite{gyamerah_towards_2025} to the TPCSK instrument identifying competencies required for navigating the culture--technology--mathematics intersection \cite{padilla-escorcia_mathematics_2025}.
+
+\subsection{Knowledge Gaps and Research Frontiers}
+
+The convergence of bibliometric, impact, and thematic analyses reveals critical gaps that define the field's immediate research agenda. The State-of-the-Art gap taxonomy identifies 11 structural gaps---combinations of frequent dimensions that never co-occur---and 3 emergent gaps representing rapidly growing topics with insufficient methodological diversification.
+
+The most consequential structural gap is the absence of experimental studies testing ethnomathematics-based pedagogical interventions (experiment $\times$ pedagogy: frequency ratio 42/6). Although ethnomathematics is the fastest-growing concept in the corpus ($10.36\times$ growth), it lacks integration with rigorous experimental designs, particularly multi-site studies (case study $\times$ ethnomathematics: 28/7). Similarly, quantitative methods have not been applied to investigate environmental and contextual factors in culturally situated learning (quantitative $\times$ environment: 12/6), leaving the field without robust measurement instruments for assessing the affective and identity-related outcomes of cultural integration.
+
+A significant methodological gap persists in scale and design. Although the corpus achieves near-average citation impact (Section~3.5), only four articles surpass 33 citations, and the field is dominated by small-sample qualitative studies (median $n = 42$). No large-scale longitudinal studies tracking the sustained effects of culturally situated interventions on numeracy development were identified. This absence of scale-up evidence constrains the field's capacity to inform national-level policy. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{coverage_methods_concepts.png}
+\caption{Coverage heatmap of methods by concepts: 42.2\% of cells remain unpopulated.}
+\label{fig:gap_heatmap}
+\end{figure}
+
+The coverage heatmap of methods by concepts (Figure~\ref{fig:gap_heatmap}) visualizes these gaps: 42.2\% of the $6 \times 15$ method--concept matrix cells remain unpopulated.
+
+A geographic gap compounds this limitation: Indonesian institutions contribute 17 of 62 documents, while Latin America, Sub-Saharan Africa beyond Ghana and South Africa, and Southeast Asia beyond Indonesia remain under-represented. The low MCP ratio noted in Section~3.2 suggests limited international collaboration restricts cross-pollination of frameworks. Additionally, the single STEM-focused article \cite{min_unpacking_2023} achieves an FWCI of 26.14; however, this isolated data point cannot support inferences about field-level demand and is noted here solely as a hypothesis-generating observation for future research. \begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{concept_evolution_heatmap.png}
+\caption{Concept evolution heatmap: emergent concepts concentrated in 2023--2025.}
+\label{fig:concept_evolution}
+\end{figure}
+
+The concept evolution heatmap (Figure~\ref{fig:concept_evolution}) confirms that emergent concepts---Ethnomathematics, Indigenous Knowledge, Teacher Attitudes---are concentrated in 2023--2025, still building their methodological base.
+
+Taken together, these findings delineate a prioritized research agenda: (1) designing and experimentally testing ethnomathematics-based interventions across multiple cultural contexts with sufficiently powered samples; (2) developing and validating quantitative instruments to measure the impact of cultural integration on mathematical identity, engagement, and numeracy outcomes; (3) conducting cross-national comparative studies leveraging the diverse implementations documented in Indonesia, Ghana, South Africa, the Philippines, and Colombia; and (4) exploring the intersection of culturally responsive pedagogy with STEM education in the primary grades, an underrepresented area in the current corpus that merits dedicated investigation.

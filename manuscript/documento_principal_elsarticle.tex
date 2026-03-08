@@ -1,0 +1,149 @@
+%% =============================================================================
+%% Documento principal — Formato elsarticle (Elsevier)
+%% Systematic Bibliometric Mapping: Culturally Situated Mathematics Education
+%% =============================================================================
+%% COMPILACIÓN:
+%%   pdflatex documento_principal_elsarticle.tex
+%%   bibtex  documento_principal_elsarticle
+%%   pdflatex documento_principal_elsarticle.tex
+%%   pdflatex documento_principal_elsarticle.tex
+%% =============================================================================
+
+\documentclass[preprint,review,12pt]{elsarticle}
+
+%% Opciones de layout para versión final (descomentar según revista):
+%% \documentclass[final,1p,times]{elsarticle}
+%% \documentclass[final,3p,times]{elsarticle}
+%% \documentclass[final,3p,times,twocolumn]{elsarticle}
+%% \documentclass[final,5p,times]{elsarticle}
+%% \documentclass[final,5p,times,twocolumn]{elsarticle}
+
+% --- Language and encoding ----------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% --- Paquetes matemáticos ----------------------------------------------------
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+% --- Tablas ------------------------------------------------------------------
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{threeparttable}
+
+% --- Tipografía: mejora cortes de palabra y justificación ------------------
+\usepackage{microtype}
+
+% --- Colores -----------------------------------------------------------------
+\usepackage[dvipsnames]{xcolor}
+
+% --- Hipervínculos -----------------------------------------------------------
+\usepackage[colorlinks=true,linkcolor=blue!60!black,
+            citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+% --- Numeración de líneas (para revisión) ------------------------------------
+\usepackage{lineno}
+
+% --- Figuras: rutas relativas desde templateArticle/ -------------------------
+\graphicspath{
+  {figuras/}
+}
+
+% --- Comandos auxiliares -----------------------------------------------------
+\newcommand{\foreign}[1]{\textit{#1}}
+
+% --- Nombre de la revista (cambiar según destino) ----------------------------
+\journal{Journal Name}
+
+% =============================================================================
+\begin{document}
+
+\begin{frontmatter}
+
+% --- Title -------------------------------------------------------------------
+\title{Bridging Context, Culture, and Critique: A Systematic Bibliometric Mapping of Culturally Situated Mathematics Education in Primary Schooling (2017--2026)}
+
+% --- Autores y afiliaciones --------------------------------------------------
+%% Descomentar y completar con los datos reales:
+%% \author[inst1]{Nombre Apellido\corref{cor1}}
+%% \ead{correo@institucion.edu}
+%% \cortext[cor1]{Corresponding author}
+%%
+%% \author[inst1]{Segundo Autor}
+%% \ead{correo2@institucion.edu}
+%%
+%% \affiliation[inst1]{organization={Department, University},
+%%             city={City},
+%%             postcode={ZIP},
+%%             state={State},
+%%             country={Country}}
+
+\author{}
+
+% --- Abstract ----------------------------------------------------------------
+\begin{abstract}
+Realistic Mathematics Education (RME), ethnomathematics, and culturally responsive pedagogy (CRP) address the relationship between culture and mathematics learning through distinct mechanisms, yet no bibliometric study has examined their convergence within a single primary-education corpus. A systematic bibliometric mapping following PRISMA 2020 guidelines was conducted across Scopus, Web of Science, and ERIC, yielding a final corpus of 62 empirical articles (2017--2026) after two-stage screening of 610 unique records. Indonesia leads production (17 documents, $h = 9$), driven by curriculum-level integration of local wisdom. Reference spectroscopy identifies three foundational waves (1990--2014), and keyword bursts confirm ethnomathematics as the fastest-growing subfield (2023--2025). An inductive thematic synthesis yields a tripartite taxonomy distinguishing RME as contextual bridge, ethnomathematics as epistemological preservation, and CRP as social-justice instrument --- operationally distinct mechanisms not previously distinguished empirically at the primary level. Critical gaps include the absence of experimental designs for ethnomathematics interventions, lack of validated cultural-mathematical identity instruments, limited cross-national research, and an underexplored CRP-STEM intersection. These findings provide a prioritized agenda and a decision framework for culturally situated curriculum design.
+\end{abstract}
+
+%% Research highlights
+\begin{highlights}
+\item First bibliometric mapping of culturally situated primary math education
+\item RME, ethnomathematics, and CRP serve distinct epistemic functions
+\item Indonesia leads global output driven by curriculum policy reform
+\item LLM-triangulated thematic synthesis yields a tripartite taxonomy
+\item Four structural gaps define a prioritized research frontier
+\end{highlights}
+
+% --- Keywords ----------------------------------------------------------------
+\begin{keyword}
+bibliometric mapping \sep culturally responsive pedagogy \sep ethnomathematics \sep primary mathematics education \sep Realistic Mathematics Education \sep science mapping \sep systematic review
+\end{keyword}
+
+\end{frontmatter}
+
+% --- Numeración de líneas (para revisión) ------------------------------------
+\linenumbers
+
+% =============================================================================
+% SECCIONES DEL ARTÍCULO
+% =============================================================================
+
+\input{introduccion}
+
+
+\input{metodologia}
+
+\input{resultados}
+
+\input{discusion}
+
+\input{conclusiones}
+
+% =============================================================================
+% DECLARACIÓN DE INTERESES
+% =============================================================================
+
+%\section*{Declaration of competing interest}
+%
+%The authors declare that they have no known competing financial interests
+%or personal relationships that could have appeared to influence the work
+%reported in this article.
+
+% =============================================================================
+% AGRADECIMIENTOS (descomentar si aplica)
+% =============================================================================
+
+%\section*{Acknowledgements}
+%Acknowledgements text.
+
+% =============================================================================
+% BIBLIOGRAFÍA
+% =============================================================================
+
+\bibliographystyle{elsarticle-num}
+\bibliography{redaccionResultados,resultados,fundamentals}
+
+\end{document}
